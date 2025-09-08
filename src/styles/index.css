@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer utilities{
+    .flex-center {
+        @apply flex justify-center items-center
+    }
+
+    .right-justify{
+        @apply flex flex-col justify-center items-end
+    }
+
+    .btn {
+        @apply hover:text-black hover:bg-white
+    }
+
+    .border-style{
+        @apply border border-sky-600 md:m-20 m-5 rounded-2xl
+    }
+
+    .hover-link{
+        @apply text-sky-600 hover:underline cursor-pointer transition
+    }
+
+    .footer-link{
+         @apply hover:text-sky-600 cursor-pointer transition
+    }
+
+    .focus-field{
+        @apply focus:outline-none focus:ring-2 focus:ring-sky-600
+    }
+}
+
+
+
+
+

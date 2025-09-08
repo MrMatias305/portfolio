@@ -14,11 +14,15 @@ const Contact = () => {
   <div className="flex flex-col md:flex-row gap-6 mb-6">
     <div>
       <h3 className="font-semibold">Email</h3>
-      <p className="hover-link">{meta.email}</p>
+      <p className="hover-link">
+        <a href={`mailto:${meta.email}`}>{meta.email}</a>
+        </p>
     </div>
     <div>
       <h3 className="font-semibold">Phone</h3>
-      <p className="hover-link">{meta.phone}</p>
+      <p className="hover-link">
+        <a href={`tel:${meta.phone}`}>{meta.phone}</a>
+      </p>
     </div>
   </div>
   

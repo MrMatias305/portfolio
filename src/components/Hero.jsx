@@ -22,8 +22,8 @@ const Hero = () => {
       </div>
 
       <div className='flex md:h-150 h-100 bg-gray-900'>
-        <div className='w-[33.3vw] md:px-5 px-2 flex items-center md:text-4xl text-3xl text-white'>
-          I love coding
+        <div className='w-[33.3vw] md:px-5 px-2 flex items-center md:text-4xl text-xl text-white'>
+          {meta.description}
         </div>
 
         <div className='w-[33.3vw] flex justify-center items-baseline-last'>
@@ -31,7 +31,7 @@ const Hero = () => {
             <img src={profile} alt="" className='-my-7' />
           </div>
           <div className='w-50 border border-sky-600 p-1 m-5 text-white rounded-full z-10'>
-            <div className='bg-sky-600 hover:bg-amber-300 hover:text-sky-600 px-5 py-2 rounded-full text-center'>
+            <div className='bg-sky-600 hover:bg-amber-300 hover:text-sky-600 px-5 py-2 rounded-full text-center transition'>
               Portfolio
             </div>
           </div>

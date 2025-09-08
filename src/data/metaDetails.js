@@ -8,7 +8,7 @@ export const meta = {
         ],
     name: "Matheesha",
     fullName: "Matheesha Mayura Dasanayaka",
-    description: [''],
+    description: ['An AI engineer building intelligent and innovative solutions.'],
 
     profession: "AI Engineer",
 
